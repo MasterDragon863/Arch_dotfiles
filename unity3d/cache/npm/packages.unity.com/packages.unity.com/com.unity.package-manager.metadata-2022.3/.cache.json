@@ -1,0 +1,2566 @@
+{
+  "_id": "com.unity.package-manager.metadata-2022.3",
+  "name": "com.unity.package-manager.metadata-2022.3",
+  "description": "Contains metadata used by the 2022.3 Unity Editor.",
+  "provider": "upm",
+  "versions": {
+    "0.0.210": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.210",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "20c51f42db648197ecc3f4ddab89c1431c71dbb1",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.210.tgz"
+      }
+    },
+    "0.0.209": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.209",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "2f23ec5588df6fa444f04dfba7b0996173edaf5c",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.209.tgz"
+      }
+    },
+    "0.0.208": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.208",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "93dd9220f5fdfa860f1ac5e8b0469944ca04692e",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.208.tgz"
+      }
+    },
+    "0.0.207": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.207",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "264da6eb151056de6bc5d3e46a944a27ec2899dd",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.207.tgz"
+      }
+    },
+    "0.0.206": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.206",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "d308d86e848e56074150bdbd0b98fe2f7fef433b",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.206.tgz"
+      }
+    },
+    "0.0.205": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.205",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "d853355aa66fcc6b50e9e1afb95ca3d4df4b94c5",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.205.tgz"
+      }
+    },
+    "0.0.204": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.204",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "0009981bcbb4581f5742d15d6d16cb4788f662e1",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.204.tgz"
+      }
+    },
+    "0.0.203": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.203",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "197de39210591b1477f70064f6e610d66b7980c2",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.203.tgz"
+      }
+    },
+    "0.0.202": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.202",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "e56e4c019e833a442ac42cb3dee87d3e9218ecb9",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.202.tgz"
+      }
+    },
+    "0.0.201": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.201",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "4f1d06f880b43448992690b3d3592dc525512dbd",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.201.tgz"
+      }
+    },
+    "0.0.200": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.200",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "1c72bc9e09110d599f74832e6076b6d42c86336b",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.200.tgz"
+      }
+    },
+    "0.0.199": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.199",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "dd50b71f2fb7e509cd30eb24f332e7af97ffe0e1",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.199.tgz"
+      }
+    },
+    "0.0.198": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.198",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "d4d2c4186d322a77ccdc62120979e6a5a748804e",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.198.tgz"
+      }
+    },
+    "0.0.197": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.197",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "73135432b01afd016afec60579ecbd01985fba55",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.197.tgz"
+      }
+    },
+    "0.0.196": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.196",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "761fa429d0465d5b646eeb37218498a660679364",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.196.tgz"
+      }
+    },
+    "0.0.195": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.195",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "938040d98ca4cdca077b27bc837f4289d1d86994",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.195.tgz"
+      }
+    },
+    "0.0.194": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.194",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "526e2bcb54d390e874f20ff4c187bcd3fbd8fb20",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.194.tgz"
+      }
+    },
+    "0.0.193": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.193",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "070e0e94c098843bc0aff6f2208bfa5a31a6ab0e",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.193.tgz"
+      }
+    },
+    "0.0.192": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.192",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "f1d95914178db878785d971433d5e3a9e1ffa12c",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.192.tgz"
+      }
+    },
+    "0.0.191": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.191",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "a92acf16b6849e1684b5b3b0c6aa08b79411734f",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.191.tgz"
+      }
+    },
+    "0.0.190": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.190",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "184df6567985df5d66d74ec5e9d2fcc4cb005031",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.190.tgz"
+      }
+    },
+    "0.0.189": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.189",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "9972a53918dcdf1f90bbc42bffa7d29f49b2b403",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.189.tgz"
+      }
+    },
+    "0.0.188": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.188",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "55b6f366bec88db5450bcfb9cb98453f919a76c8",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.188.tgz"
+      }
+    },
+    "0.0.187": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.187",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "81e1a0abaa9ccd285bd52626b70445718e74260f",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.187.tgz"
+      }
+    },
+    "0.0.186": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.186",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "3e4a0b346a7f99c3dc83590f153e0e4a72fcc46d",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.186.tgz"
+      }
+    },
+    "0.0.185": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.185",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "62ecbe8e99f719d942c1b7caf9fd3f0b8ef6a030",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.185.tgz"
+      }
+    },
+    "0.0.184": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.184",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "f639283c0939d84b3c5c396a0159c07df160dbf1",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.184.tgz"
+      }
+    },
+    "0.0.183": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.183",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "b7c23819c417d1ee5830cf0fb2f6cc11d66b8e71",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.183.tgz"
+      }
+    },
+    "0.0.182": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.182",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "8e773c50706729e30c0ce60c0a394fd1906f4c0f",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.182.tgz"
+      }
+    },
+    "0.0.181": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.181",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "d45c170b8974b777a1e3f9b610f6a3a41115179b",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.181.tgz"
+      }
+    },
+    "0.0.180": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.180",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "1ed3d5db1ddeb2857972c61c06ef57888479b8c2",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.180.tgz"
+      }
+    },
+    "0.0.179": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.179",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "d7a38827446cd5af91d03adb1ddb1ac09a910e34",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.179.tgz"
+      }
+    },
+    "0.0.178": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.178",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "480e588b1b77be3cae0f93117ede541464c2be3b",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.178.tgz"
+      }
+    },
+    "0.0.177": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.177",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "20ff9f2304f0a836de8887cc4880ba8a35e54c1d",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.177.tgz"
+      }
+    },
+    "0.0.176": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.176",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "743de514a6e5ca6e8b1e905f967dfec00b4e63fd",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.176.tgz"
+      }
+    },
+    "0.0.175": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.175",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "593fadc39704c103238ead6a5ba2580c9e15313d",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.175.tgz"
+      }
+    },
+    "0.0.174": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.174",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "f871fd8cddc38344f629980af8017470cb847641",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.174.tgz"
+      }
+    },
+    "0.0.173": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.173",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "a5a3024d7e49454890dbf23004184197bb899754",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.173.tgz"
+      }
+    },
+    "0.0.172": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.172",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "2cc8f5c1ca11f97a6b2b3006edc7164c21ee267c",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.172.tgz"
+      }
+    },
+    "0.0.171": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.171",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "ce2be78c512bf8a2d52124048cf721676bd5f751",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.171.tgz"
+      }
+    },
+    "0.0.170": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.170",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "3a8bcc55641cd81d0309800b8ff52ac06bcf1759",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.170.tgz"
+      }
+    },
+    "0.0.169": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.169",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "778383d6e2b30402a772ae4ae298d09a1148d499",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.169.tgz"
+      }
+    },
+    "0.0.168": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.168",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "aff37cec4e2d6f285e768c0c8b44073e26030453",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.168.tgz"
+      }
+    },
+    "0.0.167": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.167",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "6f4d75783b1ba7af896621fd6b30ce5036af7c7c",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.167.tgz"
+      }
+    },
+    "0.0.166": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.166",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "c7edc2a62d33fc3a83a9827cce10cc2eb926f176",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.166.tgz"
+      }
+    },
+    "0.0.165": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.165",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "14fcd9fd59d913c07b427465136c6a5dbcc4fafd",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.165.tgz"
+      }
+    },
+    "0.0.164": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.164",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "a39bf662d3d042e96538521a927d851395e8d3fe",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.164.tgz"
+      }
+    },
+    "0.0.163": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.163",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "eb63a420eb8f664ccfd630d724b1cafdc6324754",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.163.tgz"
+      }
+    },
+    "0.0.162": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.162",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "993135c86b08842ff6acc4ec0e13ceed14f48165",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.162.tgz"
+      }
+    },
+    "0.0.161": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.161",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "641afa04d464ed9cbba3e5ba88af703d3568cc0a",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.161.tgz"
+      }
+    },
+    "0.0.160": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.160",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "f6eede10a9da06db51bbd7e812b320ffea8c9f22",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.160.tgz"
+      }
+    },
+    "0.0.159": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.159",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "8899bbac5449bde6fd0cafa4eb16c10ce641d543",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.159.tgz"
+      }
+    },
+    "0.0.158": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.158",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "45bb68c2687c6a7142f59a5d75e99cd4bdd2097a",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.158.tgz"
+      }
+    },
+    "0.0.157": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.157",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "cf0a2c672b17c3ecbb65ce28b416ce45dd2c830d",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.157.tgz"
+      }
+    },
+    "0.0.156": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.156",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "54ae0793b80ec0e6ae5e394a1208d87ddf1d2068",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.156.tgz"
+      }
+    },
+    "0.0.155": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.155",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "792025e7f82b300eb5457c757477c66549368524",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.155.tgz"
+      }
+    },
+    "0.0.154": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.154",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "a60122b239fe007ba6ac53c554d0e2f37782cb36",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.154.tgz"
+      }
+    },
+    "0.0.153": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.153",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "a3f9201b9b43b9567cf67c85991b2d670d36e630",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.153.tgz"
+      }
+    },
+    "0.0.152": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.152",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "2ce4be66a96ad24f79de796ad3424c522150c543",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.152.tgz"
+      }
+    },
+    "0.0.150": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.150",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "ef1bd499b8a298cb8be56d595048d0065e31721c",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.150.tgz"
+      }
+    },
+    "0.0.149": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.149",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "789c45e55393d7cb9ca64a845c8566286b5aca16",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.149.tgz"
+      }
+    },
+    "0.0.148": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.148",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "6945e5fa81f204d1f24b43dd06d47accee8554a9",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.148.tgz"
+      }
+    },
+    "0.0.147": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.147",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "5bf55b30d41385e6736fd2b4409dbd8642fbd8f2",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.147.tgz"
+      }
+    },
+    "0.0.146": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.146",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "3b9677f5a86d58095ecd47936cbcecceb7fbbf28",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.146.tgz"
+      }
+    },
+    "0.0.145": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.145",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "a9ea5a99baf7868633dfdd0c3f54fa4c26860a5e",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.145.tgz"
+      }
+    },
+    "0.0.144": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.144",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "4d92a3746f085297fb19093ca8efe63c32b33a87",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.144.tgz"
+      }
+    },
+    "0.0.143": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.143",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "17b237ef8b04f8f7d07ae855e7108880c3d1b6c0",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.143.tgz"
+      }
+    },
+    "0.0.142": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.142",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "cd24f4eb1869ab4c1e8025abb55ae7c86f77e286",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.142.tgz"
+      }
+    },
+    "0.0.141": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.141",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "fad075af3fdbb7fec53a8832165deb795689d6d8",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.141.tgz"
+      }
+    },
+    "0.0.140": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.140",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "93371c20b89e292476c6ab3620c1b0e9dcae9f01",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.140.tgz"
+      }
+    },
+    "0.0.139": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.139",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "4108cbf59f9fb59351f786e90afae28cb480b182",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.139.tgz"
+      }
+    },
+    "0.0.138": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.138",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "d130d2216c658175b69f1e31f6e9f66aa2162705",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.138.tgz"
+      }
+    },
+    "0.0.137": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.137",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "8923c857553576ae4e66a25a15566f6242fbc107",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.137.tgz"
+      }
+    },
+    "0.0.136": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.136",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "355837528c6f5d35c65a89e218406bb2ef14532d",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.136.tgz"
+      }
+    },
+    "0.0.135": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.135",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "3e558d8e7056d0633145786ef96144fcf0dd455c",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.135.tgz"
+      }
+    },
+    "0.0.134": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.134",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "b92396947af037282edf386bfad9348df95b2000",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.134.tgz"
+      }
+    },
+    "0.0.133": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.133",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "bc16df7ce9aa9aef561772fbed9dee9df8ca4169",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.133.tgz"
+      }
+    },
+    "0.0.132": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.132",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "9ab989e52508be678f7e8cec855628361090de15",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.132.tgz"
+      }
+    },
+    "0.0.131": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.131",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "8432875d8d084cf9e57db5343f2462d370697f81",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.131.tgz"
+      }
+    },
+    "0.0.130": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.130",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "903486c804d52130cb6cd05a494775af6293496d",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.130.tgz"
+      }
+    },
+    "0.0.129": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.129",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "d79923c8962f3ad579f67b0e4fb5ff0216841bc0",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.129.tgz"
+      }
+    },
+    "0.0.128": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.128",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "8f78ebc014a47d9a9eff9495845133602deda0a0",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.128.tgz"
+      }
+    },
+    "0.0.127": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.127",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "725b84f6eeeab574e99cdaa63eeb2b64ea7f5467",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.127.tgz"
+      }
+    },
+    "0.0.126": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.126",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "5cc772e66f794b5978410f22eb59e1d1f2cab10b",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.126.tgz"
+      }
+    },
+    "0.0.125": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.125",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "4b0c92e793dc2aaba2edff6efd1141640f4ec27d",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.125.tgz"
+      }
+    },
+    "0.0.124": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.124",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "4797d9666f8ec85c0ad9fea943499fefbf93cfd3",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.124.tgz"
+      }
+    },
+    "0.0.123": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.123",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "6445e125e26053788ec7c8648543b0be18b20f03",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.123.tgz"
+      }
+    },
+    "0.0.122": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.122",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "1fe682ad6fa5497808831a1cc1b9503efd07cc53",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.122.tgz"
+      }
+    },
+    "0.0.121": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.121",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "c7ec3347a88a7fb5d94756c3ba98c0d72c84b0c5",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.121.tgz"
+      }
+    },
+    "0.0.120": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.120",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "3f3aace1c1b6c29ab9d83fc5db6369313440b581",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.120.tgz"
+      }
+    },
+    "0.0.119": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.119",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "babf719ea91aa6917c96cc85b21819bc85adb13c",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.119.tgz"
+      }
+    },
+    "0.0.118": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.118",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "3b8682b93c810c425f661aed84707c9171168980",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.118.tgz"
+      }
+    },
+    "0.0.117": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.117",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "9ced6f76980dc246996f81d9c0598212d8343c4f",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.117.tgz"
+      }
+    },
+    "0.0.116": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.116",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "1345240d76a41a1cfdf90ffffba249779cad8688",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.116.tgz"
+      }
+    },
+    "0.0.115": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.115",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "5a188dcd8532575b4cb375d566e848cf5381853a",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.115.tgz"
+      }
+    },
+    "0.0.114": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.114",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "c8fa872f30023ec93b76cd48d6c4078714c4be8b",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.114.tgz"
+      }
+    },
+    "0.0.113": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.113",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "d9dcec0f5dd195aabf5e154faad3c5ba991d9bff",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.113.tgz"
+      }
+    },
+    "0.0.112": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.112",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "e401d6ccf9bf463efcf7ac9f16ff5b8f6f7403e8",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.112.tgz"
+      }
+    },
+    "0.0.111": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.111",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "bb2801ddf22cce34a8c05988baa0dead90f3dcc3",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.111.tgz"
+      }
+    },
+    "0.0.110": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.110",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "d265da67cbfa21701f7ed04c9f71323ac5d5f526",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.110.tgz"
+      }
+    },
+    "0.0.109": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.109",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "788f383b4306786ead53598e4b64be079b401549",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.109.tgz"
+      }
+    },
+    "0.0.108": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.108",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "8efed0f3cc085fbeabc6ef4eecd54cdf3ef7ed81",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.108.tgz"
+      }
+    },
+    "0.0.107": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.107",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "31a8b029b791b2751b9f587f4b26a806fb4fe8b6",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.107.tgz"
+      }
+    },
+    "0.0.106": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.106",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "7de00cc8d0d24c535d4862e2f47d13d29f1d44e4",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.106.tgz"
+      }
+    },
+    "0.0.105": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.105",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "4d65b77968bc1b60cdd46cb66b6711cee7fd9885",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.105.tgz"
+      }
+    },
+    "0.0.104": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.104",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "f0445a7df178f4b55314ac11efab38134bd9900b",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.104.tgz"
+      }
+    },
+    "0.0.103": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.103",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "eff8cfff732fd13baf7b3b816cfea1953ebbd28f",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.103.tgz"
+      }
+    },
+    "0.0.102": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.102",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "7a3ca06002346217c85d8f5b7cb036cd1e69f0bf",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.102.tgz"
+      }
+    },
+    "0.0.101": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.101",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "56f2d8ef0cfa217fccb22c379b8b04e946eb0aad",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.101.tgz"
+      }
+    },
+    "0.0.100": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.100",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "8e37a594ed37d12ba11f0242bd6ef1bf31dda68d",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.100.tgz"
+      }
+    },
+    "0.0.99": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.99",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "a6034e0dc200b91c7164e4ce29a723bb061f92f9",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.99.tgz"
+      }
+    },
+    "0.0.79": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.79",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "07c53d763f9f4107dbec352efcc218634d031740",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.79.tgz"
+      }
+    },
+    "0.0.78": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.78",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "4c7f3869a421cd50cf6649380a6740e2b24ef2ae",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.78.tgz"
+      }
+    },
+    "0.0.77": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.77",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "8e10e42ff0c91aa43b696c92a8ed40244d220b5c",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.77.tgz"
+      }
+    },
+    "0.0.75": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.75",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "abd98bc7c8120373dbe8e0d97447a803e74e3878",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.75.tgz"
+      }
+    },
+    "0.0.74": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.74",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "fad319f2798fda271486e4f3743f738115e2c8dd",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.74.tgz"
+      }
+    },
+    "0.0.73": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.73",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "37c5b094c6cce81031edc83ff351fe0c0e8e0158",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.73.tgz"
+      }
+    },
+    "0.0.72": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.72",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "46ff24c133e47ea9148704d4507db04043d282a4",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.72.tgz"
+      }
+    },
+    "0.0.71": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.71",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "070086156875ee1562d759555182a75304d50ff5",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.71.tgz"
+      }
+    },
+    "0.0.69": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.69",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "c9211b2654336c3599279955a65add4f9ba01bbf",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.69.tgz"
+      }
+    },
+    "0.0.68": {
+      "type": "metadata",
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.68",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "ceec41633af3d432ba9833dc2f7f1b3e409d5bbe",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.68.tgz"
+      }
+    },
+    "0.0.66": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "f2a8ab04e6e9e4656dc47c01707ccd19e37e2b54"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "3f1c2ea08bb06b925f75f3946e7de233e7bfa774"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.66",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "959f0fee756db81c503416c0bb2f87229f74a3b9",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.66.tgz"
+      }
+    },
+    "0.0.65": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "21af2e7a86210731dba751e3bdc7394e3b6f3f26"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "9b51c380dead4ed60ae4d2eb5e17257e24fa3070"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.65",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "e364f4a2b5978b2c05334a72cb71c3f4a7775fa1",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.65.tgz"
+      }
+    },
+    "0.0.64": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "5bf5ebb5f0452e03570377b8c4e51c0fb30b8469"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "d6ea1024630d6bb5dba7db985c091fba2fa3a595"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.64",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "7c4ad0be1408a5d09cb1e9a50f3ab29f74a03223",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.64.tgz"
+      }
+    },
+    "0.0.63": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "6d73039c9ca18a104ca1894d1ac0a04e9726ff66"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "0626aaa4e7a68d389e07c9dc73b74c12cf08692f"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.63",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "f096bf856c9afc00906bc7971e7753801ad3791a",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.63.tgz"
+      }
+    },
+    "0.0.62": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "2f0a38f4c50d9bdb183af3e5ef4afa044424733c"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "7b63efb428fe060f743b9adc96a8797c93a518bf"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.62",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "e2ed125b813817e906e7a409457e3dfab8d9ec93",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.62.tgz"
+      }
+    },
+    "0.0.61": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "a6f79e042bdae71fbd279e05457cc0d8b1444c5c"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "b1acee8243c9706d484ca1fcf3a856ec44c9b700"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.61",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "cbc6a2c286ddc647a3821d545f6b16be0b2f45d9",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.61.tgz"
+      }
+    },
+    "0.0.60": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "c27040d6e143e7bafb9284a022c2ba3840140100"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "647616a9d70a1cc0b6b3e79e67c7b7bdcb798966"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.60",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "60109332a7886729940362e977d02d4409f90f94",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.60.tgz"
+      }
+    },
+    "0.0.59": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "27d6b07ff6342766229fc33f8eab0d2c3be6ec5b"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "6d92de3c56f6f8d941711762e1ae929b5721d66b"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.59",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "78e0119cf114345341dde64a1fe1ffdc3cbd2cc6",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.59.tgz"
+      }
+    },
+    "0.0.58": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "1ce6cca77b64ff133811d1461b3ff3ffc386faa4"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "56b33c9d5c717cdd2dc2a9a2b9a67b64612c30ba"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.58",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "fa0170aeecb0646fed2450660f7eed0febd6698b",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.58.tgz"
+      }
+    },
+    "0.0.57": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "75e7585e781aff809b4e3f866f864a99c49d5a67"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "430482cd97161e440fc32b967e02a381a74cd5e9"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.57",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "d67fc479ac14ed40b54bd4ea34b80df579eabd69",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.57.tgz"
+      }
+    },
+    "0.0.56": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "fe1674ac33342b3b0d1a0897038a80c1caab782c"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "d5819fb8f882878680f3c37b2dd8648731da7564"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.56",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "ad74ed242713a37252b42a237f4355c6e00e2300",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.56.tgz"
+      }
+    },
+    "0.0.55": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "fc9f7ab84a37a6c36541d850735b4f74a057d60e"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "6b4ba27ca79f76a4253efe34b612dae4d2e52702"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.55",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "d317af5fe3810dce9212478f673b22cbd1b27d9b",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.55.tgz"
+      }
+    },
+    "0.0.54": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "f199cdd74b0140367392b153addcc11654ecde29"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "412be4f5655416e2b8c82efaeb269329c5ed9ffb"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.54",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "462b02b3624ca6995bdeb327e15ac3b63b70de56",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.54.tgz"
+      }
+    },
+    "0.0.53": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "e6acedde8e535ab42b05d814bc0cf180a40f583e"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "cba40c76044fdf6ed6aa2cea46de76846afd1ab9"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.53",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "692241c56fe992e7404c3d1d1b4070192ab48c21",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.53.tgz"
+      }
+    },
+    "0.0.52": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "f3e138be0b2285f18809fb90f57776c51a3e9f5d"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "4352338cd8b77aabde9ae78ef8ad69125921da36"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.52",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "51188f07f3ecb107478cf0c1d8fe19ae72647bfe",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.52.tgz"
+      }
+    },
+    "0.0.51": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "9cd65b5775aa2176c6086987fed0de45a01cf624"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "1118c9eef57e6c71772900a04b7bfb1084198f84"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.51",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "47538211cff36c2e6c99d3d9ed73c51d019de3df",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.51.tgz"
+      }
+    },
+    "0.0.50": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "e4d943c666b35c0ccf28301107aa0419bd6d216a"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "d27781e671aa5564c683c589897daa8e2f026d20"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.50",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "7638eb070580ed7bc167fcf02912fb26af067181",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.50.tgz"
+      }
+    },
+    "0.0.49": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "9f2bab5d227fdf372d2c3fc5ef2df37d61768283"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "291d2f418704bae3048dc9f98d64d4b9c69f5848"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.49",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "73eb8fbe1237a39bf924e3ae99ab4a553c924887",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.49.tgz"
+      }
+    },
+    "0.0.48": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "f9afaa247c4e14f869203a111bd02173adf93a66"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "fd6e27ab830def30fdf8f1d3d2f825f8e3235ae1"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.48",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "88179eea42acd936aad1316322cf107e81e22d0a",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.48.tgz"
+      }
+    },
+    "0.0.47": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "a6031b099c92854f624f21df0165d3a7d2445ac3"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "fc2c18677cb7f65031c8fbafe73046ceba6a3533"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.47",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "d86e20a1b9f3727f857c7b6166b31f5013ef9f6c",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.47.tgz"
+      }
+    },
+    "0.0.46": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "31d449a2f0030ecc0599755253a929eb6e16e071"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "d13946fbe8b74767bdea9b85cd6407aafe3ce556"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.46",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "b4b46f3d3dd51308a32c6a434a195118a5e9236c",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.46.tgz"
+      }
+    },
+    "0.0.43": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "e873e3521f040712c0cfe27683f3ec548bbf1bbb"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "fef5f24721891ff9579a6728b12a4e5755ab78d1"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.43",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "deea11668e82561cfe88cd85ba9903484bba94dd",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.43.tgz"
+      }
+    },
+    "0.0.42": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "f21a30eda09b9f418a8c66d3b0b7bd9cbd5cf844"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "97138574982c6a20894035197be8275d01091781"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.42",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "4b5e0cfd0ebee65b92db00b790e2bcf81e5217f0",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.42.tgz"
+      }
+    },
+    "0.0.39": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "1d0c61f1cab62593d4a95a7c981919cd672d295a"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "10ffbc0cb5312ccb2efde8611294acb49981ece3"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.39",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "d4a848d2c9559e0f7a8ad44190610bad0c8e172b",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.39.tgz"
+      }
+    },
+    "0.0.38": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "75cc513deef6a793a750da2f54dd7e75ba3b81a8"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "270e6ed4d1bc45e094a75ee53598b6f360b63f50"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.38",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "60c96cfe2ff6030eb626a5d0cad9539e0b45e779",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.38.tgz"
+      }
+    },
+    "0.0.36": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "54002c0de91fbf909026792e066c5c20cf9aa56e"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "d5d68421fa716507271cf75525965adb8cb04306"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.36",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "3ff618dbad3f45faecc9b82c38ddce00b0941deb",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.36.tgz"
+      }
+    },
+    "0.0.34": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "a3d66ad2b2f26829a3aa1595a8af1548fd448b63"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "ccd1f75dbc7fecec90ef14eb66d3bdecf7a2e874"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.34",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "34962147ca250fecf55d0b177efed150352c4daa",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.34.tgz"
+      }
+    },
+    "0.0.33": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "8ca0b8ed09b20adb02786b7896ca31bea896239f"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "105ef657f13404da408886c58b08d855f7927ecb"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.33",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "970f652919d2a64e9b13db0573be94e5ec238be4",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.33.tgz"
+      }
+    },
+    "0.0.32": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "f17fd75a5c180afdaff48ccf586b0e46a3400d37"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "8d0588b9e49fa71258d30adcbd44d688fecf2bb6"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.32",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "a082402166b49150e173abde8a1085d30bbfa2fa",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.32.tgz"
+      }
+    },
+    "0.0.31": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "6d15ef8c67bdf67b32de1a4378d98e1d2eec6f9d"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "c360dd563a3fcc760499a31f73d1a3c855544a2c"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.31",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "d89d49038e767295a3456a8cedff66792b89f187",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.31.tgz"
+      }
+    },
+    "0.0.30": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "a241b1e1e490886e2cef7a5736c97920ef82ac39"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "c58ff014aa273b8d115ef18a6a3b50b4d41ddf3a"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.30",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "9f2bd31cc8cd7817c69cc562c28b97c4d2d5b169",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.30.tgz"
+      }
+    },
+    "0.0.27": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "dce01217379a5b1270a64e7865c2fce3c8feac6e"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "3579e1001afec7f2fca1e7ac6fa4735557284cdb"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.27",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "fb5c9682f6639354ef53bcb7eefb1f6f70ac2b6d",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.27.tgz"
+      }
+    },
+    "0.0.26": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "7b18666db8a219b13ad6f0d8570c70c042acbbfe"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "78887ab2906f3aefa8916e16b16ebdedf5501ca2"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.26",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "cf87c3b1700ca48963c9cffdd15c7dbd10619e86",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.26.tgz"
+      }
+    },
+    "0.0.25": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "b09fabf7ccea6a2bbdc2f363fd0803d993b94b58"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "38d2429cc82d1be2f2a7c0e91620c961ffc3bd65"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.25",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "403902834793d4cf90ff191513233671724495a7",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.25.tgz"
+      }
+    },
+    "0.0.23": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "658454011cb2bcc7378669b92de4a47b3c5a0f78"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "4b890712d2f873b6e7e02222e99e9a6363ca9e11"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.23",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "72a4574e4be41a262a197f85d33c0d20b4c30f60",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.23.tgz"
+      }
+    },
+    "0.0.22": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "acff3afe42b46f53247e8c2dc9d318106d874ffe"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "ea98e80864aed0586a5871b879134bf019166816"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.22",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "4b085c6d74267636fd1595544e4f39b88da329d6",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.22.tgz"
+      }
+    },
+    "0.0.20": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "d8e9fdf1240fc6ec3e31516a170d353666b3406a"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "adbd6fa76639c09e143c7c5b56d6c21e17081105"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.20",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "ca781f94d7524fa42ecfe0e693ea29ca5fec1b08",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.20.tgz"
+      }
+    },
+    "0.0.16": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "53568a6a358c1dd81d36b55018040b7a6ac47c3c"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "06a4d03f034be52ad95ed9d1e73576e38c396077"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.16",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "003434c322d3f8a3920cb69a8e818b76982d8a68",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.16.tgz"
+      }
+    },
+    "0.0.15": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "5b3df5e13c487f8693902191d9530a5e05c806b9"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "3c014d661213ec3710bfcddbfc760ccece494c90"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.15",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "6bcddd40f560edf3f99a2ed997d6a9da17ea6dd4",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.15.tgz"
+      }
+    },
+    "0.0.14": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "0afed6b4e65a19c87ccf2007bae55fafd45323e6"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "c949185ee4b6e598dad885b1caddbacb226d3efa"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.14",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "2897e8d9dc55140385d81b5ef396a357f9eba3cc",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.14.tgz"
+      }
+    },
+    "0.0.13": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "069e4bb4340ce6f56832e598cd51795834cdb5f1"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "f28fcab42f0e07d32eb89d1cfc4b68c18bc49f96"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.13",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "9c61ff22f5d8746916636d3fe6ebd1839b301477",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.13.tgz"
+      }
+    },
+    "0.0.12": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "ccaf8af2795eeae74ea5d98328a44a2ff200fa9e"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "1dea2c01a39b3ca548e8410f2e814fd3bb0dbc45"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.12",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "da6fa8a640850b645e869e5fc6ff52ccf77a996e",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.12.tgz"
+      }
+    },
+    "0.0.11": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "727ffd4904ef9b10228018462a499ab3597bce04"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "6af0c09e1fbca30094f459c48def0596c4db690a"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.11",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "0ac3f31eabad0042316d3a350243e11b17ed4947",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.11.tgz"
+      }
+    },
+    "0.0.10": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "c4deacd5ee69e49567342a502f0f97543d2c86be"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "4e276360d8c40f644246ddd444f842259b11a2ce"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.10",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "b3f5a957b2503f917b4c6b36054d1a9b3d0ab655",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.10.tgz"
+      }
+    },
+    "0.0.7": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "2b36e74202c3023d19d3c5d0bd6e8af46814f6a8"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "49bf8ea12cdfd208b43b8abde8b3d1de53560e6a"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.7",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "9dc19e57ad16952ba586db5bb56ecd275b71dafe",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.7.tgz"
+      }
+    },
+    "0.0.6": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "c07e251d598597a8bff1f0fdd60e0548cdcb70e0"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "50366ff6feb6ab363a8333b69590e064b216318b"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.6",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "991fa49d4a7b1ff506c94fa14447311fc2697a36",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.6.tgz"
+      }
+    },
+    "0.0.5": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "235fe4856355c23d99e384798347d0cb7b99b481"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "6ef11499c2b051015f22d7018744d32ad1a47ee5"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.5",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "1484f89328c103de43d0d3197870a55ec63b493e",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.5.tgz"
+      }
+    },
+    "0.0.4": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "7b548455653d326b9357f75e24641351c46d8072"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "cbe9e2096420829a9a089e0dddac341252382e98"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.4",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "6bb6899d7f9e585d86dca9bc9959a682ec9afeb8",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.4.tgz"
+      }
+    },
+    "0.0.2": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "314fb6ff92f02f563b959e36abb23ee50f2c6ab2"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "b96dcb229fbfbdc6259ce1eca78491f74531fcd9"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.2",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "c40e7ff9f560ef98b7adc91625b212777ddde37f",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.2.tgz"
+      }
+    },
+    "0.0.1": {
+      "type": "metadata",
+      "files": [
+        "manifest-overrides.json"
+      ],
+      "upmCi": {
+        "footprint": "5e594d632014d78bf719bde68b8ace639e623a98"
+      },
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/rm-remote-upm-package-metadata",
+        "revision": "75bbe006d4edd6dc7411fb54061ef3b46180474a"
+      },
+      "name": "com.unity.package-manager.metadata-2022.3",
+      "version": "0.0.1",
+      "description": "Contains metadata used by the 2022.3 Unity Editor.",
+      "dependencies": {},
+      "dist": {
+        "shasum": "710db5b6733a4dae1b204e5de456824d3b850ae4",
+        "tarball": "https://download.packages.unity.com/com.unity.package-manager.metadata-2022.3/-/com.unity.package-manager.metadata-2022.3-0.0.1.tgz"
+      }
+    }
+  },
+  "time": {
+    "0.0.210": "2026-03-19T07:37:08.879Z",
+    "0.0.209": "2026-03-14T08:35:31.869Z",
+    "0.0.208": "2026-03-13T07:47:15.470Z",
+    "0.0.207": "2026-03-11T07:59:02.493Z",
+    "0.0.206": "2026-03-06T07:41:21.852Z",
+    "0.0.205": "2026-03-05T07:37:11.260Z",
+    "0.0.204": "2026-03-03T07:39:06.176Z",
+    "0.0.203": "2026-02-05T07:38:02.534Z",
+    "0.0.202": "2026-01-29T07:36:06.998Z",
+    "0.0.201": "2026-01-21T07:37:52.988Z",
+    "0.0.200": "2026-01-07T07:36:12.700Z",
+    "0.0.199": "2026-01-06T07:36:17.590Z",
+    "0.0.198": "2025-12-20T07:35:42.435Z",
+    "0.0.197": "2025-12-17T07:37:25.443Z",
+    "0.0.196": "2025-12-13T07:38:45.561Z",
+    "0.0.195": "2025-12-04T16:36:07.822Z",
+    "0.0.194": "2025-12-02T07:36:12.854Z",
+    "0.0.193": "2025-11-26T13:36:08.700Z",
+    "0.0.192": "2025-11-22T07:59:12.342Z",
+    "0.0.191": "2025-11-20T11:05:11.196Z",
+    "0.0.190": "2025-11-03T16:27:14.791Z",
+    "0.0.189": "2025-10-23T07:45:46.926Z",
+    "0.0.188": "2025-10-22T07:36:50.172Z",
+    "0.0.187": "2025-10-16T07:49:46.050Z",
+    "0.0.186": "2025-10-03T07:35:59.974Z",
+    "0.0.185": "2025-09-25T09:23:58.696Z",
+    "0.0.184": "2025-09-22T15:27:17.011Z",
+    "0.0.183": "2025-09-22T14:31:17.352Z",
+    "0.0.182": "2025-09-21T07:36:17.129Z",
+    "0.0.181": "2025-09-20T07:55:23.756Z",
+    "0.0.180": "2025-09-19T08:13:12.722Z",
+    "0.0.179": "2025-09-18T07:37:37.834Z",
+    "0.0.178": "2025-09-17T07:38:03.045Z",
+    "0.0.177": "2025-09-16T07:35:33.466Z",
+    "0.0.176": "2025-09-15T07:37:03.184Z",
+    "0.0.175": "2025-09-14T07:39:53.475Z",
+    "0.0.174": "2025-09-13T07:37:12.492Z",
+    "0.0.173": "2025-09-12T07:40:13.228Z",
+    "0.0.172": "2025-09-11T08:08:04.770Z",
+    "0.0.171": "2025-09-10T07:35:43.379Z",
+    "0.0.170": "2025-09-09T07:35:18.264Z",
+    "0.0.169": "2025-09-08T07:39:14.513Z",
+    "0.0.168": "2025-09-07T07:39:34.676Z",
+    "0.0.167": "2025-09-06T08:01:53.551Z",
+    "0.0.166": "2025-09-05T07:37:19.072Z",
+    "0.0.165": "2025-09-04T23:54:54.145Z",
+    "0.0.164": "2025-09-04T00:27:03.563Z",
+    "0.0.163": "2025-09-03T00:07:20.824Z",
+    "0.0.162": "2025-09-01T18:13:39.848Z",
+    "0.0.161": "2025-08-31T07:35:55.568Z",
+    "0.0.160": "2025-08-30T07:37:29.246Z",
+    "0.0.159": "2025-08-29T07:38:07.184Z",
+    "0.0.158": "2025-08-28T08:50:01.094Z",
+    "0.0.157": "2025-08-28T00:12:27.359Z",
+    "0.0.156": "2025-08-26T08:09:03.691Z",
+    "0.0.155": "2025-08-25T07:36:06.133Z",
+    "0.0.154": "2025-08-24T07:36:59.494Z",
+    "0.0.153": "2025-08-23T09:17:48.786Z",
+    "0.0.152": "2025-08-22T08:06:08.379Z",
+    "0.0.150": "2025-08-20T11:45:19.424Z",
+    "0.0.149": "2025-08-19T17:49:53.313Z",
+    "0.0.148": "2025-08-18T07:36:51.873Z",
+    "0.0.147": "2025-08-17T07:39:24.155Z",
+    "0.0.146": "2025-08-16T08:26:19.129Z",
+    "0.0.145": "2025-08-15T07:35:46.036Z",
+    "0.0.144": "2025-08-14T07:39:00.883Z",
+    "0.0.143": "2025-08-13T07:37:47.187Z",
+    "0.0.142": "2025-08-12T07:55:31.291Z",
+    "0.0.141": "2025-08-11T07:39:27.959Z",
+    "0.0.140": "2025-08-10T07:37:37.496Z",
+    "0.0.139": "2025-08-09T07:39:27.691Z",
+    "0.0.138": "2025-08-08T07:56:51.158Z",
+    "0.0.137": "2025-08-07T07:40:27.642Z",
+    "0.0.136": "2025-08-06T07:39:12.383Z",
+    "0.0.135": "2025-08-05T07:38:05.621Z",
+    "0.0.134": "2025-08-04T08:05:36.564Z",
+    "0.0.133": "2025-08-03T07:40:59.519Z",
+    "0.0.132": "2025-08-02T07:39:05.838Z",
+    "0.0.131": "2025-08-01T07:40:28.059Z",
+    "0.0.130": "2025-07-31T07:52:16.125Z",
+    "0.0.129": "2025-07-30T07:37:38.358Z",
+    "0.0.128": "2025-07-29T07:40:51.584Z",
+    "0.0.127": "2025-07-28T07:48:37.078Z",
+    "0.0.126": "2025-07-26T07:37:14.694Z",
+    "0.0.125": "2025-07-25T13:26:55.903Z",
+    "0.0.124": "2025-07-23T08:15:43.038Z",
+    "0.0.123": "2025-07-22T07:38:34.985Z",
+    "0.0.122": "2025-07-21T07:39:31.550Z",
+    "0.0.121": "2025-07-20T07:40:11.967Z",
+    "0.0.120": "2025-07-19T07:37:19.979Z",
+    "0.0.119": "2025-07-18T07:38:10.569Z",
+    "0.0.118": "2025-07-17T16:24:28.437Z",
+    "0.0.117": "2025-07-17T07:38:02.563Z",
+    "0.0.116": "2025-07-16T10:27:35.046Z",
+    "0.0.115": "2025-07-15T07:39:16.638Z",
+    "0.0.114": "2025-07-14T07:44:23.466Z",
+    "0.0.113": "2025-07-13T07:37:01.890Z",
+    "0.0.112": "2025-07-12T07:36:41.852Z",
+    "0.0.111": "2025-07-11T07:52:40.295Z",
+    "0.0.110": "2025-07-10T07:38:35.591Z",
+    "0.0.109": "2025-07-10T00:19:22.086Z",
+    "0.0.108": "2025-07-08T18:31:06.024Z",
+    "0.0.107": "2025-07-01T08:27:20.285Z",
+    "0.0.106": "2025-06-27T09:27:41.215Z",
+    "0.0.105": "2025-06-17T08:53:33.618Z",
+    "0.0.104": "2025-06-02T07:36:31.584Z",
+    "0.0.103": "2025-05-30T07:43:03.621Z",
+    "0.0.102": "2025-05-05T13:35:48.677Z",
+    "0.0.101": "2025-04-24T07:35:28.526Z",
+    "0.0.100": "2025-04-04T07:41:51.686Z",
+    "0.0.99": "2025-04-02T18:41:42.863Z",
+    "0.0.79": "2025-04-02T14:23:33.500Z",
+    "0.0.78": "2025-04-01T12:59:12.150Z",
+    "0.0.77": "2025-03-19T15:08:36.155Z",
+    "0.0.75": "2025-02-24T16:25:48.329Z",
+    "0.0.74": "2025-02-24T15:11:24.855Z",
+    "0.0.73": "2025-02-24T10:58:10.292Z",
+    "0.0.72": "2025-01-17T16:21:48.660Z",
+    "0.0.71": "2025-01-09T18:58:53.960Z",
+    "0.0.69": "2024-12-05T11:48:59.160Z",
+    "0.0.68": "2024-11-19T14:43:20.708Z",
+    "0.0.66": "2024-09-27T12:56:31.880Z",
+    "0.0.65": "2024-09-18T09:27:22.598Z",
+    "0.0.64": "2024-09-10T11:09:42.575Z",
+    "0.0.63": "2024-08-28T20:04:13.709Z",
+    "0.0.62": "2024-08-20T09:26:02.000Z",
+    "0.0.61": "2024-08-08T08:28:15.000Z",
+    "0.0.60": "2024-08-05T14:11:18.000Z",
+    "0.0.59": "2024-07-30T09:56:50.000Z",
+    "0.0.58": "2024-07-26T16:11:55.000Z",
+    "0.0.57": "2024-07-26T09:29:44.000Z",
+    "0.0.56": "2024-07-25T09:24:29.000Z",
+    "0.0.55": "2024-07-24T17:01:00.000Z",
+    "0.0.54": "2024-07-17T18:00:32.000Z",
+    "0.0.53": "2024-07-09T16:43:40.000Z",
+    "0.0.52": "2024-06-20T16:53:01.000Z",
+    "0.0.51": "2024-05-25T10:15:35.000Z",
+    "0.0.50": "2024-04-30T16:24:02.000Z",
+    "0.0.49": "2024-04-29T09:48:46.000Z",
+    "0.0.48": "2024-04-26T14:55:59.000Z",
+    "0.0.47": "2024-04-24T16:55:24.000Z",
+    "0.0.46": "2024-04-24T09:24:42.000Z",
+    "0.0.43": "2024-04-12T06:42:47.000Z",
+    "0.0.42": "2024-03-20T10:43:33.000Z",
+    "0.0.39": "2024-01-25T12:11:31.000Z",
+    "0.0.38": "2024-01-22T10:40:52.000Z",
+    "0.0.36": "2024-01-17T16:42:30.000Z",
+    "0.0.34": "2024-01-12T11:26:53.000Z",
+    "0.0.33": "2023-12-18T16:33:39.000Z",
+    "0.0.32": "2023-11-30T13:24:15.000Z",
+    "0.0.31": "2023-11-27T15:56:08.000Z",
+    "0.0.30": "2023-11-27T14:49:30.000Z",
+    "0.0.27": "2023-11-07T08:52:19.000Z",
+    "0.0.26": "2023-11-01T10:13:10.000Z",
+    "0.0.25": "2023-10-30T15:34:58.000Z",
+    "0.0.23": "2023-10-26T12:00:58.000Z",
+    "0.0.22": "2023-10-16T13:23:15.000Z",
+    "0.0.20": "2023-10-12T08:01:58.000Z",
+    "0.0.16": "2023-09-25T16:06:39.000Z",
+    "0.0.15": "2023-09-14T09:40:35.000Z",
+    "0.0.14": "2023-08-24T19:40:32.000Z",
+    "0.0.13": "2023-08-09T16:00:16.000Z",
+    "0.0.12": "2023-08-08T13:12:00.000Z",
+    "0.0.11": "2023-08-04T09:33:57.000Z",
+    "0.0.10": "2023-08-03T16:16:35.000Z",
+    "0.0.7": "2023-07-05T13:00:29.000Z",
+    "0.0.6": "2023-06-26T18:40:46.000Z",
+    "0.0.5": "2023-06-21T12:11:48.000Z",
+    "0.0.4": "2023-06-20T17:57:37.000Z",
+    "0.0.2": "2023-06-06T09:04:14.000Z",
+    "0.0.1": "2023-05-31T09:19:28.000Z"
+  },
+  "dist-tags": {
+    "latest": "0.0.210"
+  },
+  "etag": "\"1b6d2-3oKnq/tYtoWsBT9RctmWo11kqiY\""
+}

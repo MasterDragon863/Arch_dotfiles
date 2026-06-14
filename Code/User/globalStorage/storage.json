@@ -1,0 +1,109 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "9ff1d6ca36445c10848bb81e592cd9cc0c1edce56da553b9028009f9021bec7e",
+    "telemetry.devDeviceId": "cb41ed59-816d-4bc3-bfed-f319922e98fb",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [],
+        "emptyWindows": [
+            {
+                "backupFolder": "1781402822990"
+            }
+        ]
+    },
+    "windowControlHeight": 35,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///home/masterdragon863": "__default__profile__",
+            "file:///home/masterdragon863/.config": "__default__profile__",
+            "file:///home/masterdragon863/.config/waybar": "__default__profile__"
+        },
+        "emptyWindows": {
+            "1781402822990": "__default__profile__"
+        }
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#121314",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#bfbfbf",
+            "background": "#121314",
+            "editorBackground": "#121314",
+            "titleBarBackground": "#191a1b",
+            "titleBarBorder": "#2a2b2c",
+            "activityBarBackground": "#191a1b",
+            "activityBarBorder": "#2a2b2c",
+            "sideBarBackground": "#191a1b",
+            "sideBarBorder": "#2a2b2c",
+            "statusBarBackground": "#191a1b",
+            "statusBarBorder": "#2a2b2c",
+            "statusBarNoFolderBackground": "#191a1b"
+        },
+        "layoutInfo": {
+            "sideBarSide": "left",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 50,
+            "activityBarWidth": 48,
+            "sideBarWidth": 0,
+            "auxiliaryBarWidth": 0,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "sideBarWidth": 194,
+            "auxiliaryBarWidth": 194,
+            "workspaces": {
+                "7cb33d71eaca8405c6a0fff1cbdf2b65": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "d26ed143e59bdf003d3bee29d96c1050": {
+                    "sideBarVisible": false,
+                    "auxiliaryBarVisible": false
+                },
+                "0905222b4b6278f961b020f046fdeca8": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "ce581971ce70e565a66846e6dc352445": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                }
+            }
+        }
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "backupPath": "/home/masterdragon863/.config/Code/Backups/1781402822990",
+            "uiState": {
+                "mode": 0,
+                "x": 1,
+                "y": 0,
+                "width": 940,
+                "height": 985,
+                "zoomLevel": -2
+            }
+        },
+        "openedWindows": []
+    },
+    "userDataProfiles": [
+        {
+            "location": "builtin/agents",
+            "name": "Agents",
+            "useDefaultFlags": {
+                "settings": true,
+                "keybindings": true,
+                "prompts": true,
+                "mcp": true,
+                "languageModels": true,
+                "snippets": true,
+                "tasks": true,
+                "extensions": true
+            }
+        }
+    ]
+}

@@ -1,0 +1,15 @@
+chromium/
+google-chrome/
+BraveSoftware/
+discord/
+Slack/
+pulse/
+Thunar/
+firefox/
+.mozilla/
+vlc/
+mpv/watch_later/
+
+gh/config.yml
+*history*
+*.log

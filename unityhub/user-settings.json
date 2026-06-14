@@ -1,0 +1,40 @@
+{
+	"version": "0.0.1",
+	"download": {
+		"maxConcurrentDownloads": 2
+	},
+	"activeOrganizationId": "all",
+	"minimizeToTray": true,
+	"hideMacOsMenuBarIcon": false,
+	"projects": {
+		"showProductNames": false
+	},
+	"sourceControl": {},
+	"deeplink": {
+		"alwaysForwardToSingleEditor": true
+	},
+	"themeSource": "dark",
+	"privacyPreferences": [
+		{
+			"id": "anonymous",
+			"isOptedIn": true
+		},
+		{
+			"id": "20067487738096",
+			"isOptedIn": true
+		}
+	],
+	"skipSignOutConfirmation": false,
+	"skipUninstallConfirmation": false,
+	"skipDeleteCustomTemplateConfirmation": false,
+	"security": {
+		"clearTokensOnLogout": true
+	},
+	"templates": {
+		"sortBy": "alphabeticalAsc",
+		"editorVersions": []
+	},
+	"developerData": {
+		"bannerHiddenForOrganizationGenesisIds": []
+	}
+}

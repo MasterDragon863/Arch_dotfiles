@@ -1,0 +1,141 @@
+# version: 1.0.0
+"$schema" = 'https://starship.rs/config-schema.json'
+
+add_newline = true
+continuation_prompt = "[═▶ ](bold 208)"
+
+# Left Prompt: High-level context and the input line
+format = """
+$username$sudo$hostname$localip$container$nix_shell
+$character"""
+
+# Right Prompt: Status, Directory, Git, and Languages
+right_format = """
+$cmd_duration$jobs$battery$time
+$directory$git_branch$git_metrics$git_status
+$package$nodejs$bun$python$rust$golang$lua$c$cpp$docker_context"""
+
+[fill]
+symbol = ' '
+
+[character]
+format = "$symbol "
+success_symbol = "[▲](bold 208)"       # Vibrant modern orange arrow
+error_symbol = "[▼](bold red)"         # Clean red error arrow
+vimcmd_symbol = "[■](bold 242)"
+vimcmd_replace_one_symbol = "◌"
+vimcmd_replace_symbol = "□"
+vimcmd_visual_symbol = "▼"
+
+[username]
+style_user = "bold 208"               # Orange username
+style_root = "bold red"
+format = "[$user]($style) "
+disabled = false
+show_always = true
+
+[sudo]
+format = "[⚡]($style)"
+style = "bold yellow"
+disabled = false
+
+[directory]
+home_symbol = "⌂"
+truncation_length = 3
+truncation_symbol = "…/"
+read_only = " 🔒"
+use_os_path_sep = true
+style = "bold white"
+format = "in [$path]($style)[$read_only]($read_only_style) "
+repo_root_style = "bold 208"          # Orange highlight for repo roots
+repo_root_format = "in [$before_root_path]($before_repo_root_style)[$repo_root]($repo_root_style)[$path]($style)[$read_only]($read_only_style) "
+
+[cmd_duration]
+format = "[⏱ $duration](244) "        # Subtle grey execution time
+
+[jobs]
+format = "[+$number](244) "
+style = "white"
+
+[localip]
+ssh_only = true
+format = "@ [$localipv4](bold 242) "
+disabled = false
+
+[time]
+disabled = false
+format = "[%R](242) "                 # Dimmed time block
+
+[battery]
+format = "[$symbol$percentage](244) "
+full_symbol = "🔋 "
+charging_symbol = "⚡ "
+discharging_symbol = "▼ "
+
+[[battery.display]]
+threshold = 20
+style = "bold red"
+
+# --- GIT CONFIGURATION (Modernized) ---
+
+[git_branch]
+format = "on [$symbol$branch]($style) "
+symbol = "🌿 "
+style = "bold 214"                    # Soft warm orange
+
+[git_metrics]
+format = '([+$added](242))([-$deleted](242)) '
+added_style = 'bold green'
+deleted_style = 'bold red'
+disabled = false
+
+[git_status]
+style = "bold 208"
+format = "([\\[$all_status$ahead_behind\\]]($style)) "
+conflicted = "🏳 "
+ahead = "⇡"
+behind = "⇣"
+diverged = "⇕"
+untracked = "?"
+stashed = "📦"
+modified = "!"
+staged = "+"
+renamed = "»"
+deleted = "✘"
+
+# --- LANGUAGES & TOOLS (Consistent Modern Formatting) ---
+
+[nodejs]
+format = "via [⬢ node $version](bold green) "
+version_format = "${raw}"
+
+[bun]
+format = "via [🥟 bun $version](bold 214) "
+
+[python]
+format = "via [🐍 py $version](bold 33) "
+
+[rust]
+format = "via [🦀 rs $version](bold 202) "   # Rust orange
+
+[golang]
+format = "via [🐹 go $version](bold 44) "
+
+[lua]
+format = "via [🌙 lua $version](bold 32) "
+
+[c]
+format = "via [🅒 $version](bold 244) "
+
+[cpp]
+format = "via [🅒🅟🅟 $version](bold 244) "
+
+[package]
+format = "is [📦 $version](bold 214) "
+
+[docker_context]
+format = "on [🐳 $context](bold 33) "
+
+[nix_shell]
+style = 'bold 205'
+format = 'via [❄️ nix]($style) '

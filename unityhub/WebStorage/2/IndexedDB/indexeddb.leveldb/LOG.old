@@ -1,0 +1,7 @@
+2026/06/12-22:06:38.708 16129 Reusing MANIFEST /home/masterdragon863/.config/unityhub/WebStorage/2/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2026/06/12-22:06:38.708 16129 Recovering log #3
+2026/06/12-22:06:38.709 16129 Reusing old log /home/masterdragon863/.config/unityhub/WebStorage/2/IndexedDB/indexeddb.leveldb/000003.log 
+2026/06/12-23:10:01.914 1614e Level-0 table #5: started
+2026/06/12-23:10:01.920 1614e Level-0 table #5: 1200 bytes OK
+2026/06/12-23:10:01.927 1614e Delete type=0 #3
+2026/06/12-23:10:01.927 1614e Manual compaction at level-0 from (begin) .. (end); will stop at (end)
