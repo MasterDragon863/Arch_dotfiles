@@ -13,5 +13,5 @@
 
     "modules-left": ["memory", "custom/vram", "disk", "hyprland/window"],
     "modules-center": ["hyprland/workspaces"],
-    "modules-right": ["battery", "pulseaudio", "network", "clock", "tray"]
+    "modules-right": ["custom/media", "battery", "pulseaudio", "network", "clock",]
 }

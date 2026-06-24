@@ -7,19 +7,20 @@
         "folders": [],
         "emptyWindows": [
             {
-                "backupFolder": "1781402822990"
+                "backupFolder": "1782279102576"
             }
         ]
     },
-    "windowControlHeight": 35,
+    "windowControlHeight": 42,
     "profileAssociations": {
         "workspaces": {
             "file:///home/masterdragon863": "__default__profile__",
             "file:///home/masterdragon863/.config": "__default__profile__",
-            "file:///home/masterdragon863/.config/waybar": "__default__profile__"
+            "file:///home/masterdragon863/.config/waybar": "__default__profile__",
+            "file:///home/masterdragon863/Desktop/GameDev/CPP/ImpactVector": "__default__profile__"
         },
         "emptyWindows": {
-            "1781402822990": "__default__profile__"
+            "1782279102576": "__default__profile__"
         }
     },
     "theme": "vs-dark",
@@ -44,7 +45,7 @@
         "layoutInfo": {
             "sideBarSide": "left",
             "editorPartMinWidth": 220,
-            "titleBarHeight": 50,
+            "titleBarHeight": 35,
             "activityBarWidth": 48,
             "sideBarWidth": 0,
             "auxiliaryBarWidth": 0,
@@ -54,8 +55,8 @@
     },
     "windowSplashWorkspaceOverride": {
         "layoutInfo": {
-            "sideBarWidth": 194,
-            "auxiliaryBarWidth": 194,
+            "sideBarWidth": 300,
+            "auxiliaryBarWidth": 300,
             "workspaces": {
                 "7cb33d71eaca8405c6a0fff1cbdf2b65": {
                     "sideBarVisible": true,
@@ -72,20 +73,24 @@
                 "ce581971ce70e565a66846e6dc352445": {
                     "sideBarVisible": true,
                     "auxiliaryBarVisible": true
+                },
+                "d0b422dd5d0b45b5daaf37372b693f69": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
                 }
             }
         }
     },
     "windowsState": {
         "lastActiveWindow": {
-            "backupPath": "/home/masterdragon863/.config/Code/Backups/1781402822990",
+            "backupPath": "/home/masterdragon863/.config/Code/Backups/1782279102576",
             "uiState": {
                 "mode": 0,
                 "x": 1,
                 "y": 0,
                 "width": 940,
                 "height": 985,
-                "zoomLevel": -2
+                "zoomLevel": 1
             }
         },
         "openedWindows": []

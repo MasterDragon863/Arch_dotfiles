@@ -3,7 +3,7 @@
 window#waybar {
     background-color: @bar-bg;
     font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-    font-size: 15px;
+    font-size: 12px;
     font-weight: bold;
 }
 
@@ -25,10 +25,6 @@ window#waybar {
     transition: all 0.2s linear;
 }
 
-#workspaces button:hover {
-    color: @wb-hvr-fg;
-    background-color: @wb-hvr-bg;
-}
 
 #workspaces button.active {
     color: @wb-act-fg;
@@ -38,7 +34,7 @@ window#waybar {
     border-radius: 8px;
 }
 
-#memory, #custom-vram, #disk, #window,
+#memory, #custom-vram, #disk, #window, #custom-media,
 #battery, #pulseaudio, #network, #clock, #tray {
     background-color: @main-bg;
     color: @main-fg;
